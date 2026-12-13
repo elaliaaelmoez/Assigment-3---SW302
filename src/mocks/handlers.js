@@ -1,0 +1,3 @@
+import { http, HttpResponse, delay } from 'msw';
+let failMode=''; export const setMockFailure=mode=>{failMode=mode;};
+export const handlers=[http.post('/api/trip/mutations',async({request})=>{await delay(450);const body=await request.json();if(failMode==='500')return HttpResponse.json({message:'Simulated server error'},{status:500});if(failMode==='409')return HttpResponse.json({title:'Server copy',cost:250,duration:60,version:(body.version||1)+1},{status:409});return HttpResponse.json({ok:true,savedAt:new Date().toISOString()});})];

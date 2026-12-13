@@ -1,0 +1,1 @@
+export const validateActivity = a => { const errors={}; if(!a.title?.trim()) errors.title='Activity title is required'; if(Number(a.duration)<0) errors.duration='Duration cannot be negative'; if(Number(a.cost)<0) errors.cost='Cost cannot be negative'; return errors; };

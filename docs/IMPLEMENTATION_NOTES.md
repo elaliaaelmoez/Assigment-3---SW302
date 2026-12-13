@@ -1,0 +1,21 @@
+# Implementation checklist
+
+- [x] Vite + React + Tailwind structure and scripts
+- [x] Context + useReducer global trip state
+- [x] localStorage hydration and persistence
+- [x] Day and activity CRUD
+- [x] Computed daily time and budget rollups
+- [x] Overpacked-day warning above 720 minutes
+- [x] Search/category URL synchronization
+- [x] HTML5 drag and drop between days
+- [x] Undo/redo and keyboard shortcuts
+- [x] Theme and currency preferences
+- [x] Error boundary, empty states, dialogs and toast
+- [x] MSW mock handlers for success, 500 and 409
+- [ ] Complete optimistic rollback + conflict field-level merge integration
+- [ ] Lazy-load modal chunks with React.lazy/Suspense
+- [ ] Virtualize columns with more than 30 activities
+- [ ] Focus trapping in all dialogs
+- [ ] Run axe-core audit and attach evidence
+- [ ] Capture 500+ card performance trace and 150–250 word analysis
+- [ ] Capture production build output and commit history evidence
